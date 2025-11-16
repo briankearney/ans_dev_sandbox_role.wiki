@@ -381,7 +381,7 @@ sequenceDiagram
 
 ## Related Documentation
 
-- **[Architecture](Architecture.md)** - Core design and concepts
-- **[Flowcharts](Flowcharts.md)** - Visual execution flows
-- **[File Reference](File-Reference.md)** - Detailed file summaries
-- **[Getting Started](Getting-Started.md)** - Quick start guide
+- **[Architecture](Architecture)** - Core design and concepts
+- **[Flowcharts](Flowcharts)** - Visual execution flows
+- **[File Reference](File-Reference)** - Detailed file summaries
+- **[Getting Started](Getting-Started)** - Quick start guide

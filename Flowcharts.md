@@ -311,7 +311,7 @@ graph LR
 
 ## Related Documentation
 
-- **[Architecture](Architecture.md)** - Core design and concepts
-- **[File Reference](File-Reference.md)** - Detailed file summaries
-- **[Sequence Diagrams](Sequence-Diagrams.md)** - Task interaction diagrams
-- **[Getting Started](Getting-Started.md)** - Quick start guide
+- **[Architecture](Architecture)** - Core design and concepts
+- **[File Reference](File-Reference)** - Detailed file summaries
+- **[Sequence Diagrams](Sequence-Diagrams)** - Task interaction diagrams
+- **[Getting Started](Getting-Started)** - Quick start guide

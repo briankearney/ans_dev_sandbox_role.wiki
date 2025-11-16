@@ -563,8 +563,8 @@ Each file provides extension opportunities:
 
 ## Related Documentation
 
-- **[Architecture](Architecture.md)** - Role design and patterns
-- **[Flowcharts](Flowcharts.md)** - Visual execution flows
-- **[Sequence Diagrams](Sequence-Diagrams.md)** - Task interactions
-- **[Getting Started](Getting-Started.md)** - Setup and usage
-- **[Advanced Usage](Advanced-Usage.md)** - Customization guide
+- **[Architecture](Architecture)** - Role design and patterns
+- **[Flowcharts](Flowcharts)** - Visual execution flows
+- **[Sequence Diagrams](Sequence-Diagrams)** - Task interactions
+- **[Getting Started](Getting-Started)** - Setup and usage
+- **[Advanced Usage](Advanced-Usage)** - Customization guide

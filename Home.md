@@ -14,7 +14,7 @@ This wiki provides complete documentation for learning and using the `ans_dev_sa
 
 **New to this role?** Start here to get up and running quickly.
 
-- **[Getting Started Guide](Getting-Started.md)** - Step-by-step setup, installation, and first playbook
+- **[Getting Started Guide](Getting-Started)** - Step-by-step setup, installation, and first playbook
 	- Prerequisites and software installation
 	- Quick 3-step quick start
 	- Environment setup and configuration
@@ -28,7 +28,7 @@ This wiki provides complete documentation for learning and using the `ans_dev_sa
 
 **Understand how the role is structured and designed.**
 
-- **[Core Architecture](Architecture.md)** - Role design, structure, and best practices
+- **[Core Architecture](Architecture)** - Role design, structure, and best practices
 	- Role purpose and overview
 	- Directory structure and organization
 	- Ansible variable precedence and hierarchy
@@ -42,7 +42,7 @@ This wiki provides complete documentation for learning and using the `ans_dev_sa
 
 **See how the role works with Mermaid diagrams and flowcharts.**
 
-- **[Flowcharts](Flowcharts.md)** - Visual execution flows and decision trees
+- **[Flowcharts](Flowcharts)** - Visual execution flows and decision trees
 	- Overall role execution flow
 	- Task execution sequence
 	- Git clone decision tree
@@ -53,7 +53,7 @@ This wiki provides complete documentation for learning and using the `ans_dev_sa
 	- Error handling flow
 	- Data flow visualization
 
-- **[Sequence Diagrams](Sequence-Diagrams.md)** - Detailed interaction sequences
+- **[Sequence Diagrams](Sequence-Diagrams)** - Detailed interaction sequences
 	- Primary Git clone workflow
 	- Variable resolution sequence
 	- Vault decryption sequence
@@ -68,7 +68,7 @@ This wiki provides complete documentation for learning and using the `ans_dev_sa
 
 **Detailed documentation of each file and directory.**
 
-- **[File Reference Guide](File-Reference.md)** - Complete file summaries and functionality
+- **[File Reference Guide](File-Reference)** - Complete file summaries and functionality
 	- Directory structure overview
 	- Core role files (tasks, defaults, vars, meta)
 	- Documentation files (README.md in each directory)
@@ -82,7 +82,7 @@ This wiki provides complete documentation for learning and using the `ans_dev_sa
 
 **Learn how to customize, extend, and integrate the role.**
 
-- **[Advanced Usage & Customization](Advanced-Usage.md)** - Extending and customizing the role
+- **[Advanced Usage & Customization](Advanced-Usage)** - Extending and customizing the role
 	- Extending the role with new functionality
 	- Creating custom task files
 	- Variable customization patterns
@@ -115,35 +115,35 @@ ans_dev_sandbox_role.wiki/
 
 ### **Path 1: Complete Beginner**
 
-1. Read: [Getting Started Guide](Getting-Started.md) - Prerequisites & Setup
-2. Read: [Architecture](Architecture.md) - Understand the role structure
-3. View: [Flowcharts](Flowcharts.md) - See execution visually
-4. Explore: [File Reference](File-Reference.md) - Understand each file
+1. Read: [Getting Started Guide](Getting-Started) - Prerequisites & Setup
+2. Read: [Architecture](Architecture) - Understand the role structure
+3. View: [Flowcharts](Flowcharts) - See execution visually
+4. Explore: [File Reference](File-Reference) - Understand each file
 5. Try: Create your first playbook and run it
 
 ### **Path 2: Experienced with Ansible**
 
-1. Skim: [Getting Started](Getting-Started.md) - Quick setup
-2. Read: [Architecture](Architecture.md) - Design patterns
-3. Study: [File Reference](File-Reference.md) - Implementation details
-4. Review: [Sequence Diagrams](Sequence-Diagrams.md) - Interaction flows
-5. Jump to: [Advanced Usage](Advanced-Usage.md) - Customization
+1. Skim: [Getting Started](Getting-Started) - Quick setup
+2. Read: [Architecture](Architecture) - Design patterns
+3. Study: [File Reference](File-Reference) - Implementation details
+4. Review: [Sequence Diagrams](Sequence-Diagrams) - Interaction flows
+5. Jump to: [Advanced Usage](Advanced-Usage) - Customization
 
 ### **Path 3: Integration/Extension Focus**
 
-1. Understand: [Architecture](Architecture.md) - Extension points
-2. Study: [Advanced Usage](Advanced-Usage.md) - Customization patterns
-3. Reference: [Flowcharts](Flowcharts.md) - Execution flows
-4. Review: [File Reference](File-Reference.md) - File dependencies
+1. Understand: [Architecture](Architecture) - Extension points
+2. Study: [Advanced Usage](Advanced-Usage) - Customization patterns
+3. Reference: [Flowcharts](Flowcharts) - Execution flows
+4. Review: [File Reference](File-Reference) - File dependencies
 5. Create custom tasks and variables
 
 ### **Path 4: Visual Learner**
 
-1. Start: [Flowcharts](Flowcharts.md) - See the execution flow
-2. Study: [Sequence Diagrams](Sequence-Diagrams.md) - Detailed interactions
-3. Reference: [Architecture](Architecture.md) - Understanding diagrams
-4. Read: [File Reference](File-Reference.md) - Component details
-5. Follow: [Getting Started](Getting-Started.md) - Practical application
+1. Start: [Flowcharts](Flowcharts) - See the execution flow
+2. Study: [Sequence Diagrams](Sequence-Diagrams) - Detailed interactions
+3. Reference: [Architecture](Architecture) - Understanding diagrams
+4. Read: [File Reference](File-Reference) - Component details
+5. Follow: [Getting Started](Getting-Started) - Practical application
 
 ---
 
@@ -176,14 +176,14 @@ ansible-playbook test.yml
 
 | Concept | Description | See |
 |---------|-------------|-----|
-| **Role** | Reusable Ansible automation package | [Architecture](Architecture.md) |
-| **Tasks** | Individual Ansible operations | [File-Reference.md#tasksmain-yml](File-Reference.md) |
-| **Variables** | Configuration values with precedence | [Architecture.md#variable-precedence](Architecture.md) |
-| **Vault** | Encrypted secrets management | [Getting-Started.md#working-with-vault](Getting-Started.md) |
-| **Tags** | Selective task execution | [Advanced-Usage.md#using-tags](Advanced-Usage.md) |
-| **Environment Setup** | Sandbox initialization | [File-Reference.md#activate-sandbox-envbash](File-Reference.md) |
-| **Git Integration** | Repository cloning | [Flowcharts.md#git-clone-workflow](Flowcharts.md) |
-| **Error Handling** | Failure recovery patterns | [Advanced-Usage.md#error-handling](Advanced-Usage.md) |
+| **Role** | Reusable Ansible automation package | [Architecture](Architecture) |
+| **Tasks** | Individual Ansible operations | [File-Reference#tasksmain-yml](File-Reference) |
+| **Variables** | Configuration values with precedence | [Architecture#variable-precedence](Architecture) |
+| **Vault** | Encrypted secrets management | [Getting-Started#working-with-vault](Getting-Started) |
+| **Tags** | Selective task execution | [Advanced-Usage#using-tags](Advanced-Usage) |
+| **Environment Setup** | Sandbox initialization | [File-Reference#activate-sandbox-envbash](File-Reference) |
+| **Git Integration** | Repository cloning | [Flowcharts#git-clone-workflow](Flowcharts) |
+| **Error Handling** | Failure recovery patterns | [Advanced-Usage#error-handling](Advanced-Usage) |
 
 ---
 
@@ -192,34 +192,34 @@ ansible-playbook test.yml
 ### **I want to...**
 
 - **Run the role for the first time**
-	→ [Getting Started Guide](Getting-Started.md) - Quick Start section
+	→ [Getting Started Guide](Getting-Started) - Quick Start section
 
 - **Understand the code structure**
-	→ [Architecture](Architecture.md) - Role Structure section
+	→ [Architecture](Architecture) - Role Structure section
 
 - **See how tasks execute**
-	→ [Flowcharts](Flowcharts.md) - Task Execution Sequence
+	→ [Flowcharts](Flowcharts) - Task Execution Sequence
 
 - **Know what each file does**
-	→ [File Reference Guide](File-Reference.md)
+	→ [File Reference Guide](File-Reference)
 
 - **Create a custom task**
-	→ [Advanced Usage](Advanced-Usage.md) - Creating Custom Tasks
+	→ [Advanced Usage](Advanced-Usage) - Creating Custom Tasks
 
 - **Override default variables**
-	→ [Advanced Usage](Advanced-Usage.md) - Variable Customization
+	→ [Advanced Usage](Advanced-Usage) - Variable Customization
 
 - **Integrate with other roles**
-	→ [Advanced Usage](Advanced-Usage.md) - Integration with Other Roles
+	→ [Advanced Usage](Advanced-Usage) - Integration with Other Roles
 
 - **Deploy to production**
-	→ [Advanced Usage](Advanced-Usage.md) - Production Deployment
+	→ [Advanced Usage](Advanced-Usage) - Production Deployment
 
 - **Debug a problem**
-	→ [Getting Started](Getting-Started.md) - Troubleshooting section
+	→ [Getting Started](Getting-Started) - Troubleshooting section
 
 - **Decrypt vault secrets**
-	→ [Getting Started](Getting-Started.md) - Working with Vault section
+	→ [Getting Started](Getting-Started) - Working with Vault section
 
 ---
 
@@ -343,6 +343,6 @@ graph TD
 
 **Happy learning! 🎉**
 
-Start with the **[Getting Started Guide](Getting-Started.md)** for setup instructions and your first playbook.
+Start with the **[Getting Started Guide](Getting-Started)** for setup instructions and your first playbook.
 
 *** End Patch

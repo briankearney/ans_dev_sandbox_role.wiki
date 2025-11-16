@@ -287,8 +287,8 @@ See the **Advanced Usage** documentation for detailed extension examples.
 
 ## Related Documentation
 
-- **[Getting Started](Getting-Started.md)** - Quick start and setup guide
-- **[File Reference](File-Reference.md)** - Detailed file summaries
-- **[Flowcharts](Flowcharts.md)** - Visual execution flows
-- **[Sequence Diagrams](Sequence-Diagrams.md)** - Task interaction diagrams
-- **[Advanced Usage](Advanced-Usage.md)** - Customization and extension
+- **[Getting Started](Getting-Started)** - Quick start and setup guide
+- **[File Reference](File-Reference)** - Detailed file summaries
+- **[Flowcharts](Flowcharts)** - Visual execution flows
+- **[Sequence Diagrams](Sequence-Diagrams)** - Task interaction diagrams
+- **[Advanced Usage](Advanced-Usage)** - Customization and extension

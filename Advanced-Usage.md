@@ -1064,8 +1064,8 @@ Create `playbooks/production.yml`:
 
 ## Related Documentation
 
-- **[Architecture](Architecture.md)** - Core design principles
-- **[Getting Started](Getting-Started.md)** - Basic usage guide
-- **[File Reference](File-Reference.md)** - Detailed file documentation
-- **[Flowcharts](Flowcharts.md)** - Visual execution flows
-- **[Sequence Diagrams](Sequence-Diagrams.md)** - Interaction diagrams
+- **[Architecture](Architecture)** - Core design principles
+- **[Getting Started](Getting-Started)** - Basic usage guide
+- **[File Reference](File-Reference)** - Detailed file documentation
+- **[Flowcharts](Flowcharts)** - Visual execution flows
+- **[Sequence Diagrams](Sequence-Diagrams)** - Interaction diagrams

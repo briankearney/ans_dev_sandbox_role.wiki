@@ -719,7 +719,7 @@ ansible-playbook --help
 After successfully running the role:
 
 ### 1. **Explore Advanced Features**
-   - See **[Advanced Usage](Advanced-Usage.md)** for customization
+   - See **[Advanced Usage](Advanced-Usage)** for customization
    - Learn about adding new tasks
    - Understand variable precedence
 
@@ -729,12 +729,12 @@ After successfully running the role:
    - Integrate with other roles
 
 ### 3. **Study the Architecture**
-   - Review **[Architecture](Architecture.md)** for design patterns
-   - Understand **[Flowcharts](Flowcharts.md)** for execution flows
-   - Study **[Sequence Diagrams](Sequence-Diagrams.md)** for interactions
+   - Review **[Architecture](Architecture)** for design patterns
+   - Understand **[Flowcharts](Flowcharts)** for execution flows
+   - Study **[Sequence Diagrams](Sequence-Diagrams)** for interactions
 
 ### 4. **Reference File Details**
-   - Check **[File Reference](File-Reference.md)** for detailed file documentation
+   - Check **[File Reference](File-Reference)** for detailed file documentation
    - Understand each file's purpose and functionality
 
 ### 5. **Real-World Usage**
@@ -792,8 +792,8 @@ avdad -f defaults/main.yml -i ans_dev_sandbox_role_some_password --color
 
 ## Related Documentation
 
-- **[Architecture](Architecture.md)** - Core design and patterns
-- **[File Reference](File-Reference.md)** - Detailed file summaries
-- **[Flowcharts](Flowcharts.md)** - Visual execution flows
-- **[Sequence Diagrams](Sequence-Diagrams.md)** - Task interactions
-- **[Advanced Usage](Advanced-Usage.md)** - Customization guide
+- **[Architecture](Architecture)** - Core design and patterns
+- **[File Reference](File-Reference)** - Detailed file summaries
+- **[Flowcharts](Flowcharts)** - Visual execution flows
+- **[Sequence Diagrams](Sequence-Diagrams)** - Task interactions
+- **[Advanced Usage](Advanced-Usage)** - Customization guide
