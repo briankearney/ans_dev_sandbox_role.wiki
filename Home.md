@@ -344,5 +344,3 @@ graph TD
 **Happy learning! 🎉**
 
 Start with the **[Getting Started Guide](Getting-Started)** for setup instructions and your first playbook.
-
-*** End Patch
