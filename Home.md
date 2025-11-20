@@ -2,13 +2,13 @@
 
 Welcome to the comprehensive documentation for the **ans_dev_sandbox_role** - a professional Ansible role demonstrating best practices for role development, Git integration, secure variable management, and infrastructure-as-code patterns.
 
-## 📚 Documentation Overview
+##  Documentation Overview
 
 This wiki provides complete documentation for learning and using the `ans_dev_sandbox_role`. Whether you're a beginner learning Ansible or an experienced developer looking for advanced patterns, you'll find detailed guides, visual diagrams, and practical examples.
 
 ---
 
-## 🎯 Quick Navigation
+##  Quick Navigation
 
 ### **Getting Started**
 
@@ -96,7 +96,7 @@ This wiki provides complete documentation for learning and using the `ans_dev_sa
 
 ---
 
-## 🗂️ Documentation Structure
+##  Documentation Structure
 
 ```
 ans_dev_sandbox_role.wiki/
@@ -111,7 +111,7 @@ ans_dev_sandbox_role.wiki/
 
 ---
 
-## 🎓 Learning Paths
+##  Learning Paths
 
 ### **Path 1: Complete Beginner**
 
@@ -147,7 +147,7 @@ ans_dev_sandbox_role.wiki/
 
 ---
 
-## 🚀 Quick Start (TL;DR)
+##  Quick Start (TL;DR)
 
 ```bash
 # 1. Clone the repository
@@ -172,7 +172,7 @@ ansible-playbook test.yml
 
 ---
 
-## 📋 Key Concepts at a Glance
+##  Key Concepts at a Glance
 
 | Concept | Description | See |
 |---------|-------------|-----|
@@ -187,7 +187,7 @@ ansible-playbook test.yml
 
 ---
 
-## 🎯 Common Tasks
+##  Common Tasks
 
 ### **I want to...**
 
@@ -223,34 +223,34 @@ ansible-playbook test.yml
 
 ---
 
-## 📊 Documentation Features
+##  Documentation Features
 
 ### **Comprehensive Content**
-- ✅ Step-by-step tutorials
-- ✅ Visual Mermaid diagrams
-- ✅ Code examples for every pattern
-- ✅ Best practices and design patterns
-- ✅ Troubleshooting guides
-- ✅ Advanced usage scenarios
-- ✅ Integration patterns
+-  Step-by-step tutorials
+-  Visual Mermaid diagrams
+-  Code examples for every pattern
+-  Best practices and design patterns
+-  Troubleshooting guides
+-  Advanced usage scenarios
+-  Integration patterns
 
 ### **Multiple Formats**
-- 📖 Detailed markdown documentation
-- 📊 Mermaid flowcharts and diagrams
-- 💾 YAML code examples
-- 🐍 Python script documentation
-- 🔧 Bash script explanations
+-  Detailed markdown documentation
+-  Mermaid flowcharts and diagrams
+-  YAML code examples
+-  Python script documentation
+-  Bash script explanations
 
 ### **Learning Aids**
-- 🎯 Quick reference tables
-- 🗂️ Clear directory structure
-- 📋 Step-by-step procedures
-- 🔗 Cross-linked references
-- 💡 Best practices highlighted
+-  Quick reference tables
+-  Clear directory structure
+-  Step-by-step procedures
+-  Cross-linked references
+-  Best practices highlighted
 
 ---
 
-## 🔍 Technology Stack
+##  Technology Stack
 
 - **Ansible**: 2.9+ (Infrastructure as Code)
 - **Python**: 3.10+ (Automation & scripting)
@@ -262,7 +262,7 @@ ansible-playbook test.yml
 
 ---
 
-## 📞 Support & Resources
+##  Support & Resources
 
 ### **Documentation Resources**
 - [Official Ansible Documentation](https://docs.ansible.com/)
@@ -280,18 +280,18 @@ ansible-playbook test.yml
 
 ---
 
-## 📝 Document Map
+##  Document Map
 
 ```mermaid
 graph TD
-		Home["🏠 Home<br/>(You are here)"]
+		Home[" Home<br/>(You are here)"]
     
-		Home --> GS["🚀 Getting Started<br/>Setup & first playbook"]
-		Home --> Arch["🏗️ Architecture<br/>Design & structure"]
-		Home --> Flow["📊 Flowcharts<br/>Execution flows"]
-		Home --> Seq["🔄 Sequence Diagrams<br/>Interactions"]
-		Home --> File["📄 File Reference<br/>File documentation"]
-		Home --> Adv["⚙️ Advanced Usage<br/>Customization"]
+		Home --> GS[" Getting Started<br/>Setup & first playbook"]
+		Home --> Arch[" Architecture<br/>Design & structure"]
+		Home --> Flow[" Flowcharts<br/>Execution flows"]
+		Home --> Seq[" Sequence Diagrams<br/>Interactions"]
+		Home --> File[" File Reference<br/>File documentation"]
+		Home --> Adv[" Advanced Usage<br/>Customization"]
     
 		GS --> Q1["✓ Prerequisites"]
 		GS --> Q2["✓ Installation"]
@@ -330,7 +330,7 @@ graph TD
 
 ---
 
-## ✨ Next Steps
+##  Next Steps
 
 1. **Choose your learning path** - Pick one from the sections above
 2. **Start with Getting Started** - Most users should start here
@@ -341,6 +341,6 @@ graph TD
 
 ---
 
-**Happy learning! 🎉**
+**Happy learning! **
 
 Start with the **[Getting Started Guide](Getting-Started)** for setup instructions and your first playbook.

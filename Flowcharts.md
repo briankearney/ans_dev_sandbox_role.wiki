@@ -76,12 +76,12 @@ sequenceDiagram
 graph TD
     START["Start: git_clone.yml"] --> T1["Create Temporary Directory"]
     T1 --> T1_OK{Creation<br/>Successful?}
-    T1_OK -->|No| FAIL1["❌ Role Fails"]
+    T1_OK -->|No| FAIL1[" Role Fails"]
     T1_OK -->|Yes| T1_REG["✓ Register temp_dir_results"]
     
     T1_REG --> T2["Clone Git Repository<br/>(HTTPS)"]
     T2 --> T2_RESULT{Clone<br/>Successful?}
-    T2_RESULT -->|No| T2_FAIL["❌ Task Failed"]
+    T2_RESULT -->|No| T2_FAIL[" Task Failed"]
     T2_RESULT -->|Yes| T2_REG["✓ Register git_clone_results<br/>changed=true"]
     
     T2_FAIL --> END_FAIL["End with Failure"]
@@ -150,7 +150,7 @@ graph TD
     G --> H["Select Best<br/>Python < 3.14"]
     H --> I{Python<br/>Found?}
     
-    I -->|No| FAIL["❌ Error:<br/>No suitable Python"]
+    I -->|No| FAIL[" Error:<br/>No suitable Python"]
     I -->|Yes| J["Create .venv<br/>with Selected Python"]
     
     J --> K{venv<br/>Created?}
@@ -175,7 +175,7 @@ graph TD
     B --> C["Extract Vault Content<br/>from YAML File"]
     
     C --> D{Vault ID<br/>Found?}
-    D -->|No| FAIL1["❌ Error:<br/>ID not found"]
+    D -->|No| FAIL1[" Error:<br/>ID not found"]
     D -->|Yes| E["Extract Indented<br/>Vault Block"]
     
     E --> F["Call ansible-vault decrypt<br/>via subprocess"]
@@ -249,13 +249,13 @@ graph TD
 graph TD
     A["Task Executes"] --> B{Check<br/>failed_when?}
     
-    B -->|Condition Met| C["❌ Task Marked Failed"]
+    B -->|Condition Met| C[" Task Marked Failed"]
     B -->|Condition Not Met| D{Check<br/>when Condition?}
     
     D -->|when=false| E["⊘ Task Skipped"]
     D -->|when=true| F{Task Logic<br/>Succeeds?}
     
-    F -->|No| G["❌ Task Failed<br/>(natural failure)"]
+    F -->|No| G[" Task Failed<br/>(natural failure)"]
     F -->|Yes| H{Check<br/>changed_when?}
     
     H -->|Set to true| I["✓ Task Success<br/>changed=true"]
