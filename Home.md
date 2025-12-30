@@ -151,7 +151,7 @@ ans_dev_sandbox_role.wiki/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/briankearney/ans_dev_sandbox_role.git
+git clone https://github.com/McIndi/ans_dev_sandbox_role.git
 cd ans_dev_sandbox_role
 
 # 2. Activate sandbox environment
@@ -267,7 +267,7 @@ ansible-playbook test.yml
 ### **Documentation Resources**
 - [Official Ansible Documentation](https://docs.ansible.com/)
 - [Ansible Galaxy](https://galaxy.ansible.com/)
-- [GitHub Repository](https://github.com/briankearney/ans_dev_sandbox_role)
+- [GitHub Repository](https://github.com/McIndi/ans_dev_sandbox_role)
 - [Git Documentation](https://git-scm.com/doc)
 - [Python Documentation](https://docs.python.org/3/)
 

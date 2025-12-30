@@ -83,7 +83,7 @@ python3 --version
 
 ```bash
 # Clone the role repository
-git clone https://github.com/briankearney/ans_dev_sandbox_role.git
+git clone https://github.com/McIndi/ans_dev_sandbox_role.git
 
 # Navigate into the directory
 cd ans_dev_sandbox_role
@@ -169,7 +169,7 @@ Create a file named `test-playbook.yml`:
   roles:
     - role: ans_dev_sandbox_role
       vars:
-        git_repo_url: "https://github.com/briankearney/ans_dev_sandbox_role"
+        git_repo_url: "https://github.com/McIndi/ans_dev_sandbox_role"
         git_repo_version: "main"
 ```
 
@@ -581,7 +581,7 @@ FAILED - PLAY RECAP - failed: [localhost]
 **Solutions:**
 ```bash
 # Check Git connectivity
-git clone https://github.com/briankearney/ans_dev_sandbox_role
+git clone https://github.com/McIndi/ans_dev_sandbox_role
 
 # Verify Git is installed
 git --version

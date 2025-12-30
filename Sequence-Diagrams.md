@@ -68,7 +68,7 @@ sequenceDiagram
     
     User->>Ansible: Include role with vars
     Ansible->>VarProvider: Load defaults/main.yml
-    VarProvider-->>Ansible: git_repo_url: https://github.com/briankearney/...
+    VarProvider-->>Ansible: git_repo_url: https://github.com/McIndi/...
     VarProvider-->>Ansible: git_repo_version: main
     
     Ansible->>VarProvider: Load vars/main.yml

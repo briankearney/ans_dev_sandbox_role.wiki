@@ -83,7 +83,7 @@ ans_dev_sandbox_role/
 
 **Example Variables:**
 ```yaml
-git_repo_url: "https://github.com/briankearney/ans_dev_sandbox_role"
+git_repo_url: "https://github.com/McIndi/ans_dev_sandbox_role"
 git_repo_version: "main"
 ```
 
@@ -126,7 +126,7 @@ ans_dev_sandbox_role_some_variable: "{{ some_variable | default('foo') }}"
 
 #### Git Configuration
 ```yaml
-git_repo_url: "https://github.com/briankearney/ans_dev_sandbox_role"
+git_repo_url: "https://github.com/McIndi/ans_dev_sandbox_role"
 git_repo_version: "main"
 ```
 - Repository URL used by git_clone task
